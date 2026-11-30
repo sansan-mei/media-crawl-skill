@@ -6,12 +6,12 @@ TARGET_URL="${2:-}"
 BASE_URL="${3:-${BIL_CRAWL_URL:-http://127.0.0.1:39002}}"
 
 if [[ -z "$PLATFORM" || -z "$TARGET_URL" ]]; then
-  echo "Usage: $0 <bilibili|douyin|xhs|youtube|zhihu> <target_url> [base_url]" >&2
+  echo "Usage: $0 <bilibili|douyin|youtube|xhs|zhihu> <target_url> [base_url]" >&2
   exit 2
 fi
 
 case "$PLATFORM" in
-  bilibili|douyin|xhs|youtube|zhihu) ;;
+  bilibili|douyin|youtube|xhs|zhihu) ;;
   *)
     echo "Unsupported platform: $PLATFORM" >&2
     exit 2

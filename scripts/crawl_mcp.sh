@@ -6,12 +6,12 @@ TARGET_URL="${2:-}"
 BASE_URL="${3:-${BIL_CRAWL_URL:-http://127.0.0.1:39002}}"
 
 if [[ -z "$TOOL" || -z "$TARGET_URL" ]]; then
-  echo "Usage: $0 <crawl_bilibili|crawl_douyin|crawl_xhs|crawl_youtube|crawl_zhihu> <target_url> [base_url]" >&2
+  echo "Usage: $0 <crawl_bilibili|crawl_douyin|crawl_youtube|crawl_xhs|crawl_zhihu> <target_url> [base_url]" >&2
   exit 2
 fi
 
 case "$TOOL" in
-  crawl_bilibili|crawl_douyin|crawl_xhs|crawl_youtube|crawl_zhihu) ;;
+  crawl_bilibili|crawl_douyin|crawl_youtube|crawl_xhs|crawl_zhihu) ;;
   *)
     echo "Unsupported tool: $TOOL (use mcp_tool.sh for bilibili_search/bilibili_uploader/bilibili_popular/bilibili_weekly)" >&2
     exit 2
